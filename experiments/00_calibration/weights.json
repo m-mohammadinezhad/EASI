@@ -1,0 +1,62 @@
+{
+  "models": 290,
+  "seed": 42,
+  "alpha": 0.5,
+  "beta": 0.5,
+  "source": "Hybrid PCA + equal",
+  "schema": "easi-rank-active-uncapped-stableS1-activeS2-rwthReach-v3",
+  "local_pca": {
+    "GodObject": 0.07,
+    "CyclicDependency": 0.0993,
+    "MessageChain": 0.3821,
+    "DeadElement": 0.0855,
+    "ChattyService": 0.3631
+  },
+  "local": {
+    "GodObject": 0.135,
+    "CyclicDependency": 0.14965,
+    "MessageChain": 0.29105000000000003,
+    "DeadElement": 0.14275000000000002,
+    "ChattyService": 0.28154999999999997
+  },
+  "local_raw": {
+    "GodObject": 0.06996838376820946,
+    "CyclicDependency": 0.09934265051621195,
+    "MessageChain": 0.38209083560050844,
+    "DeadElement": 0.08546376394406045,
+    "ChattyService": 0.3631343661710096
+  },
+  "local_pc1": {
+    "GodObject": -0.12775941843113597,
+    "CyclicDependency": 0.18139563288191163,
+    "MessageChain": 0.6976823004216289,
+    "DeadElement": 0.15605335139083304,
+    "ChattyService": 0.6630685594805273
+  },
+  "local_variance": 0.3063522678679641,
+  "global_pca": {
+    "S1": 0.1205,
+    "S2": 0.4464,
+    "S3": 0.0109,
+    "S4": 0.4222
+  },
+  "global": {
+    "S1": 0.18525,
+    "S2": 0.3482,
+    "S3": 0.13045,
+    "S4": 0.3361
+  },
+  "global_raw": {
+    "S1": 0.12049835558257747,
+    "S2": 0.4464013198209985,
+    "S3": 0.010933686719093288,
+    "S4": 0.42216663787733066
+  },
+  "global_pc1": {
+    "S1": 0.19242502004320586,
+    "S2": 0.7128626984042349,
+    "S3": -0.017460112844659093,
+    "S4": 0.6741620942656564
+  },
+  "global_variance": 0.3588515901155561
+}
